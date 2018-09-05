@@ -1,0 +1,19 @@
+This app followed the official [RabbitMQ tutorials](https://www.rabbitmq.com/tutorials/tutorial-one-spring-amqp.html) to implement a sender and a receiver with Spring Profiles.
+
+# Tut1 - Getting Started
+
+![](https://www.rabbitmq.com/img/tutorials/python-one.png)
+
+Simply accepting and forwarding messages.
+
+# Tut2 - Work Queues
+
+![](https://www.rabbitmq.com/img/tutorials/python-two.png)
+
+Distribute time-consuming tasks among multiple workers. A worker process running in the background will pop the tasks and eventually execute the job.
+
+# Tut3 - Publish/Subscribe
+
+![](https://www.rabbitmq.com/img/tutorials/bindings.png)
+
+Sending messages to many consumers at once with the help of an exchange, which receives messages from producers and pushes them to queues. There are different exchange types: direct, topic, headers and fanout. In this tutorial, the fanout exchange is used to broadcast messages to all the queues.
