@@ -16,4 +16,10 @@ Distribute time-consuming tasks among multiple workers. A worker process running
 
 ![](https://www.rabbitmq.com/img/tutorials/bindings.png)
 
-Sending messages to many consumers at once with the help of an exchange, which receives messages from producers and pushes them to queues. There are different exchange types: direct, topic, headers and fanout. In this tutorial, the fanout exchange is used to broadcast messages to all the queues.
+Sending messages to many consumers at once with the help of an exchange, which receives messages from producers and pushes them to queues. In this tutorial, the *fanout* exchange is used to broadcast messages to all the queues.
+
+# Tut4 - Routing
+
+![](https://www.rabbitmq.com/img/tutorials/python-four.png)
+
+Directing messages to certain receivers using the *direct* exchange.
