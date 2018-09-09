@@ -22,4 +22,4 @@ Sending messages to many consumers at once with the help of an exchange, which r
 
 ![](https://www.rabbitmq.com/img/tutorials/python-four.png)
 
-Directing messages to certain receivers using the *direct* exchange.
+Directing messages to certain receivers using the *direct* exchange based on routing keys.
