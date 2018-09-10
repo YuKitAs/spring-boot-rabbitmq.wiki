@@ -23,3 +23,9 @@ Sending messages to many consumers at once with the help of an exchange, which r
 ![](https://www.rabbitmq.com/img/tutorials/python-four.png)
 
 Directing messages to certain receivers using the *direct* exchange based on routing keys.
+
+# Tut5 - Remote Procedure Call (RPC)
+
+![](https://www.rabbitmq.com/img/tutorials/python-six.png)
+
+A client sends a request message (using the *direct* exchange based on routing key `rpc`) to a RPC server which returns Fibonacci numbers.
